@@ -10,7 +10,11 @@ The data was read from Starfield game version 1.16.244.0.
 
 - `commands.json` and `commands.csv` hold every command the page lists (1,526 rows).
 
-The JSON files are one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). The CSV files hold the same rows in UTF-8 with a header row. Where a field is a list, the CSV joins its values with a semicolon and a space (`; `).
+The JSON file is one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). The CSV file holds the same rows in UTF-8 with a header row.
+
+Where a field is a list, the JSON file holds a real list. The CSV file joins the values with a semicolon and a space (`; `), and splitting the cell on that text recovers the list.
+
+Yes-or-no fields appear as `true` or `false` in the JSON files and as the text `true` or `false` in the CSV files. A value that does not apply appears as an empty string (or an empty list) in the JSON files and as an empty cell in the CSV files.
 
 ## Every command the page lists
 
@@ -32,10 +36,8 @@ Each row is one command. The names and help text are the game's own and include 
 
 Commands added by SFSE plugins are not included.
 
-The `parameters` field is a list in the JSON file. In the CSV file its values are joined with a semicolon and a space.
-
 Only command names, help text and examples are included. No game code or game files are in this folder.
 
 ## License
 
-These files are released under the MIT License, the same license as the rest of this repository (see the LICENSE file in the repository root).
+The data is released under the MIT License. The full text is in the LICENSE file at https://github.com/taosecurity/starfield-console-commands/blob/main/LICENSE.
