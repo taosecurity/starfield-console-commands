@@ -14,7 +14,7 @@ The JSON file is one object with the keys `game_version`, `generated` (the date 
 
 Where a field is a list, the JSON file holds a real list. The CSV file joins the values with a semicolon and a space (`; `), and splitting the cell on that text recovers the list.
 
-Yes-or-no fields appear as `true` or `false` in the JSON files and as the text `true` or `false` in the CSV files. A value that does not apply appears as an empty string (or an empty list) in the JSON files and as an empty cell in the CSV files.
+Yes-or-no fields appear as `true` or `false` in the JSON file and as the text `true` or `false` in the CSV file. A value that does not apply appears as an empty string (or an empty list) in the JSON file and as an empty cell in the CSV file.
 
 ## Every command the page lists
 
